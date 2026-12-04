@@ -10,6 +10,7 @@
 - 已有真实账号的内容与台账：2026-11-06 交接记录中的昵称为 **lapplax**、handle 为 **@MattDjj**；原计划 `ZongShi（互～） / AI 弄潮儿` 已作废。账号资料、指标及接口可用性均为历史快照，本次未在线复测。
 - 目标是将该号的发帖、互动与增长交由 **mt.ai** 接管；内容方向已定为**时政 / 日常评论**，增长为首要目的。
 - **交接尚未完成，周一（2026-11-09）继续**（用户 2026-11-07 确认）。接管说明见 [HANDOVER.md](HANDOVER.md)。现有脚本和历史动作记录不能视为接管已完成或当前自动化正在运行。
+- 2026-12-01 一次性采集第三个账号 **@b4s7s3（ペレ，日语「1 分钟反转短篇」）**：主贴阅读量 ≥100 万的 **43 组**帖子，整条取回「主贴＋回复1＋回复2＋收尾」，产出 Markdown / Word / Excel 三份文档；同窗口另取 10 万–50 万 30 条、50 万–100 万 13 条，同样整条成文（[docs/b4s7s3-20261201/](docs/b4s7s3-20261201/)）。该号按三段式连载，回复段不进独立时间线，必须整条取回；收尾分两种：31 条是致谢文字、12 条没有自己的文字（引用转发到另一篇故事，标了类型和指向）。接口只能回溯到 2026-10-12，更早约 7 周未取得，已在文档内标注。
 
 ## 当前产物
 
@@ -24,6 +25,8 @@
 | [data/eval/](data/eval/)、[guard/banned.md](guard/banned.md)、[guard/check_text.py](guard/check_text.py) | 三批样稿、自评报告与出稿前硬拦截 |
 | [data/drafts/](data/drafts/) | 稿件库；每条用「`### id 时段·模板·字数` + 代码块」排版，便于整条复制；稿件日期不证明已排期或已发布 |
 | [scripts/fetch_news.py](scripts/fetch_news.py) | 手动获取当日热榜，为时事稿保留来源 |
+| [scripts/collect_threads.py](scripts/collect_threads.py)、[scripts/build_report.py](scripts/build_report.py)、[scripts/archive_manifest.py](scripts/archive_manifest.py) | 按阅读量挑原帖、用 `/2/thread` 整条取回对话链，导出 md/docx/xlsx；样本见 [docs/b4s7s3-20261201/](docs/b4s7s3-20261201/) |
+| [data/target/b4s7s3-20261201/](data/target/b4s7s3-20261201/) | @b4s7s3 采集存档：164 页原始分页、88 组对话链原始响应与合并结果；`manifest.json` 记全部校验和，`README.md` 记口径与复算命令 |
 | [scripts/match_published.py](scripts/match_published.py)、[data/scheduled/published.jsonl](data/scheduled/published.jsonl) | 已发帖与稿件匹配；现有台账仅覆盖当时首屏可见的 4 条 |
 | [scripts/collect_metrics.py](scripts/collect_metrics.py)、[data/metrics/snapshots.jsonl](data/metrics/snapshots.jsonl) | 帖子互动与账号指标历史快照；查看数可能缺失 |
 | [scripts/engage.py](scripts/engage.py)、[data/growth/](data/growth/) | 已有搜索扫描、点赞、关注工具和历史台账；回关工具 `follow_back.py` 已废弃，勿用 |

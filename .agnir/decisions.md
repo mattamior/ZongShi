@@ -1,5 +1,7 @@
 # Decisions
 
+- **@b4s7s3 只作内容存档（2026-12-04）**：该号（日语「1 分钟反转短篇」）按主贴阅读量三档（≥100 万 / 50–100 万 / 10–50 万）整条取回并存档，不进风格对标、不进 `accounts.json`、不进评分与起草参考；补分口径与 812 条评分不变。覆盖只到 2026-10-12，更早 7 周受 FxTwitter 时间线上限，不追补、不称全量。
+
 - **新增对标账号（2026-11-10，Principal）**：把 https://x.com/btcmos（香港老雷，美股 / BTC / AI）加入对标。采集口径与主对标一致——FxTwitter 公开接口、无登录、窗口 `2026-10-20` 起，本次取到 514 条原创帖；不追更早历史，也不称全量。评分页按账号给页签，评分仍是全局 `{id: score}`（ID 唯一，线上 KV 形状不变）；`style_priority.py` 按账号分块。@btcmos 未评分前不进入 `>4 分` 起草参考，默认生成口径仍是主对标。
 - **评分落地方式（2026-11-09）**：浏览器 localStorage 无法被外部读取（`~/Library/Application Support/Google/Chrome` 受 macOS 保护，Operation not permitted），因此页面加「保存到仓库」按钮，经 `site/serve.py` 的 `POST /save` 直接写 `data/eval/target-ratings.json` 与 `data/drafts/review.json`。导出下载仍保留为兜底。
 - **起草参考范围（2026-11-09，Principal）**：只参考对标评分 **>4 分**的帖子起草；≤4 分不作为模仿对象。落地为 `scripts/style_priority.py --min 4` 生成的 `data/eval/target-priority.json`（当前 298 条全量里保留 59 条）。

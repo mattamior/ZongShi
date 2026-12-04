@@ -1,0 +1,510 @@
+{
+ "status": {
+  "type": "status",
+  "url": "https://x.com/b4s7s3/status/2116278220983288267",
+  "id": "2116278220983288267",
+  "text": "じいちゃん、ばあちゃんに誘拐された理由が予想外すぎる。",
+  "raw_text": {
+   "text": "じいちゃん、ばあちゃんに誘拐された理由が予想外すぎる。 https://t.co/IQ61DEIQXc",
+   "display_text_range": [
+    0,
+    27
+   ],
+   "facets": [
+    {
+     "type": "media",
+     "indices": [
+      28,
+      51
+     ],
+     "id": "2116278214301777920",
+     "display": "pic.x.com/IQ61DEIQXc",
+     "original": "https://t.co/IQ61DEIQXc",
+     "replacement": "https://x.com/b4s7s3/status/2116278220983288267/photo/1"
+    },
+    {
+     "type": "media",
+     "indices": [
+      28,
+      51
+     ],
+     "id": "2116278214276567040",
+     "display": "pic.x.com/IQ61DEIQXc",
+     "original": "https://t.co/IQ61DEIQXc",
+     "replacement": "https://x.com/b4s7s3/status/2116278220983288267/photo/2"
+    },
+    {
+     "type": "media",
+     "indices": [
+      28,
+      51
+     ],
+     "id": "2116278214243078144",
+     "display": "pic.x.com/IQ61DEIQXc",
+     "original": "https://t.co/IQ61DEIQXc",
+     "replacement": "https://x.com/b4s7s3/status/2116278220983288267/photo/3"
+    },
+    {
+     "type": "media",
+     "indices": [
+      28,
+      51
+     ],
+     "id": "2116278214268203008",
+     "display": "pic.x.com/IQ61DEIQXc",
+     "original": "https://t.co/IQ61DEIQXc",
+     "replacement": "https://x.com/b4s7s3/status/2116278220983288267/photo/4"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "b4s7s3",
+   "url": "https://x.com/b4s7s3",
+   "id": "2090801756053876736",
+   "followers": 2900,
+   "following": 511,
+   "likes": 2870,
+   "media_count": 128,
+   "statuses": 4192,
+   "name": "ペレ",
+   "description": "最後の1行で、物語がひっくり返る|夫婦の秘密、家族の嘘、職場の裏切り。|人間関係のドロドロや大どんでん返しが好きな人へ。|1分で読める衝撃の創作ストーリーを毎日投稿|まずは固定ポストから。",
+   "raw_description": {
+    "text": "最後の1行で、物語がひっくり返る|夫婦の秘密、家族の嘘、職場の裏切り。|人間関係のドロドロや大どんでん返しが好きな人へ。|1分で読める衝撃の創作ストーリーを毎日投稿|まずは固定ポストから。",
+    "facets": []
+   },
+   "location": "",
+   "banner_url": "https://pbs.twimg.com/profile_banners/2090801756053876736/1789953703",
+   "avatar_url": "https://pbs.twimg.com/profile_images/2104201936048467968/xD8RH0ol_200x200.jpg",
+   "joined": "Fri Aug 21 14:02:38 +0000 2026",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 1,
+  "reposts": 5,
+  "likes": 12,
+  "bookmarks": 2,
+  "quotes": 1,
+  "embed_card": "summary_large_image",
+  "created_at": "Fri Oct 30 21:17:01 +0000 2026",
+  "created_timestamp": 1793395021,
+  "possibly_sensitive": false,
+  "views": 201513,
+  "is_note_tweet": false,
+  "community_note": null,
+  "lang": "ja",
+  "replying_to": null,
+  "media": {
+   "all": [
+    {
+     "type": "photo",
+     "id": "2116278214301777920",
+     "url": "https://pbs.twimg.com/media/HV6H0slbAAALVoZ.jpg?name=orig",
+     "width": 1080,
+     "height": 1920
+    },
+    {
+     "type": "photo",
+     "id": "2116278214276567040",
+     "url": "https://pbs.twimg.com/media/HV6H0sfaUAAwzAl.jpg?name=orig",
+     "width": 1080,
+     "height": 1920
+    },
+    {
+     "type": "photo",
+     "id": "2116278214243078144",
+     "url": "https://pbs.twimg.com/media/HV6H0sXbUAAN3ra.jpg?name=orig",
+     "width": 1080,
+     "height": 1920
+    },
+    {
+     "type": "photo",
+     "id": "2116278214268203008",
+     "url": "https://pbs.twimg.com/media/HV6H0sdasAAYQ-v.jpg?name=orig",
+     "width": 1080,
+     "height": 1920
+    }
+   ],
+   "photos": [
+    {
+     "type": "photo",
+     "id": "2116278214301777920",
+     "url": "https://pbs.twimg.com/media/HV6H0slbAAALVoZ.jpg?name=orig",
+     "width": 1080,
+     "height": 1920
+    },
+    {
+     "type": "photo",
+     "id": "2116278214276567040",
+     "url": "https://pbs.twimg.com/media/HV6H0sfaUAAwzAl.jpg?name=orig",
+     "width": 1080,
+     "height": 1920
+    },
+    {
+     "type": "photo",
+     "id": "2116278214243078144",
+     "url": "https://pbs.twimg.com/media/HV6H0sXbUAAN3ra.jpg?name=orig",
+     "width": 1080,
+     "height": 1920
+    },
+    {
+     "type": "photo",
+     "id": "2116278214268203008",
+     "url": "https://pbs.twimg.com/media/HV6H0sdasAAYQ-v.jpg?name=orig",
+     "width": 1080,
+     "height": 1920
+    }
+   ],
+   "mosaic": {
+    "type": "mosaic_photo",
+    "formats": {
+     "jpeg": "https://mosaic.fxtwitter.com/jpeg/2116278220983288267/HV6H0slbAAALVoZ/HV6H0sfaUAAwzAl/HV6H0sXbUAAN3ra/HV6H0sdasAAYQ-v",
+     "webp": "https://mosaic.fxtwitter.com/webp/2116278220983288267/HV6H0slbAAALVoZ/HV6H0sfaUAAwzAl/HV6H0sXbUAAN3ra/HV6H0sdasAAYQ-v"
+    }
+   }
+  },
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ "thread": [
+  {
+   "type": "status",
+   "url": "https://x.com/b4s7s3/status/2116278220983288267",
+   "id": "2116278220983288267",
+   "text": "じいちゃん、ばあちゃんに誘拐された理由が予想外すぎる。",
+   "raw_text": {
+    "text": "じいちゃん、ばあちゃんに誘拐された理由が予想外すぎる。 https://t.co/IQ61DEIQXc",
+    "display_text_range": [
+     0,
+     27
+    ],
+    "facets": [
+     {
+      "type": "media",
+      "indices": [
+       28,
+       51
+      ],
+      "id": "2116278214301777920",
+      "display": "pic.x.com/IQ61DEIQXc",
+      "original": "https://t.co/IQ61DEIQXc",
+      "replacement": "https://x.com/b4s7s3/status/2116278220983288267/photo/1"
+     },
+     {
+      "type": "media",
+      "indices": [
+       28,
+       51
+      ],
+      "id": "2116278214276567040",
+      "display": "pic.x.com/IQ61DEIQXc",
+      "original": "https://t.co/IQ61DEIQXc",
+      "replacement": "https://x.com/b4s7s3/status/2116278220983288267/photo/2"
+     },
+     {
+      "type": "media",
+      "indices": [
+       28,
+       51
+      ],
+      "id": "2116278214243078144",
+      "display": "pic.x.com/IQ61DEIQXc",
+      "original": "https://t.co/IQ61DEIQXc",
+      "replacement": "https://x.com/b4s7s3/status/2116278220983288267/photo/3"
+     },
+     {
+      "type": "media",
+      "indices": [
+       28,
+       51
+      ],
+      "id": "2116278214268203008",
+      "display": "pic.x.com/IQ61DEIQXc",
+      "original": "https://t.co/IQ61DEIQXc",
+      "replacement": "https://x.com/b4s7s3/status/2116278220983288267/photo/4"
+     }
+    ]
+   },
+   "author": {
+    "screen_name": "b4s7s3",
+    "url": "https://x.com/b4s7s3",
+    "id": "2090801756053876736",
+    "followers": 2900,
+    "following": 511,
+    "likes": 2870,
+    "media_count": 128,
+    "statuses": 4192,
+    "name": "ペレ",
+    "description": "最後の1行で、物語がひっくり返る|夫婦の秘密、家族の嘘、職場の裏切り。|人間関係のドロドロや大どんでん返しが好きな人へ。|1分で読める衝撃の創作ストーリーを毎日投稿|まずは固定ポストから。",
+    "raw_description": {
+     "text": "最後の1行で、物語がひっくり返る|夫婦の秘密、家族の嘘、職場の裏切り。|人間関係のドロドロや大どんでん返しが好きな人へ。|1分で読める衝撃の創作ストーリーを毎日投稿|まずは固定ポストから。",
+     "facets": []
+    },
+    "location": "",
+    "banner_url": "https://pbs.twimg.com/profile_banners/2090801756053876736/1789953703",
+    "avatar_url": "https://pbs.twimg.com/profile_images/2104201936048467968/xD8RH0ol_200x200.jpg",
+    "joined": "Fri Aug 21 14:02:38 +0000 2026",
+    "protected": false,
+    "website": null,
+    "verification": {
+     "verified": true,
+     "verified_at": null,
+     "type": "individual"
+    },
+    "type": "profile"
+   },
+   "replies": 1,
+   "reposts": 5,
+   "likes": 12,
+   "bookmarks": 2,
+   "quotes": 1,
+   "embed_card": "summary_large_image",
+   "created_at": "Fri Oct 30 21:17:01 +0000 2026",
+   "created_timestamp": 1793395021,
+   "possibly_sensitive": false,
+   "views": 201513,
+   "is_note_tweet": false,
+   "community_note": null,
+   "lang": "ja",
+   "replying_to": null,
+   "media": {
+    "all": [
+     {
+      "type": "photo",
+      "id": "2116278214301777920",
+      "url": "https://pbs.twimg.com/media/HV6H0slbAAALVoZ.jpg?name=orig",
+      "width": 1080,
+      "height": 1920
+     },
+     {
+      "type": "photo",
+      "id": "2116278214276567040",
+      "url": "https://pbs.twimg.com/media/HV6H0sfaUAAwzAl.jpg?name=orig",
+      "width": 1080,
+      "height": 1920
+     },
+     {
+      "type": "photo",
+      "id": "2116278214243078144",
+      "url": "https://pbs.twimg.com/media/HV6H0sXbUAAN3ra.jpg?name=orig",
+      "width": 1080,
+      "height": 1920
+     },
+     {
+      "type": "photo",
+      "id": "2116278214268203008",
+      "url": "https://pbs.twimg.com/media/HV6H0sdasAAYQ-v.jpg?name=orig",
+      "width": 1080,
+      "height": 1920
+     }
+    ],
+    "photos": [
+     {
+      "type": "photo",
+      "id": "2116278214301777920",
+      "url": "https://pbs.twimg.com/media/HV6H0slbAAALVoZ.jpg?name=orig",
+      "width": 1080,
+      "height": 1920
+     },
+     {
+      "type": "photo",
+      "id": "2116278214276567040",
+      "url": "https://pbs.twimg.com/media/HV6H0sfaUAAwzAl.jpg?name=orig",
+      "width": 1080,
+      "height": 1920
+     },
+     {
+      "type": "photo",
+      "id": "2116278214243078144",
+      "url": "https://pbs.twimg.com/media/HV6H0sXbUAAN3ra.jpg?name=orig",
+      "width": 1080,
+      "height": 1920
+     },
+     {
+      "type": "photo",
+      "id": "2116278214268203008",
+      "url": "https://pbs.twimg.com/media/HV6H0sdasAAYQ-v.jpg?name=orig",
+      "width": 1080,
+      "height": 1920
+     }
+    ],
+    "mosaic": {
+     "type": "mosaic_photo",
+     "formats": {
+      "jpeg": "https://mosaic.fxtwitter.com/jpeg/2116278220983288267/HV6H0slbAAALVoZ/HV6H0sfaUAAwzAl/HV6H0sXbUAAN3ra/HV6H0sdasAAYQ-v",
+      "webp": "https://mosaic.fxtwitter.com/webp/2116278220983288267/HV6H0slbAAALVoZ/HV6H0sfaUAAwzAl/HV6H0sXbUAAN3ra/HV6H0sdasAAYQ-v"
+     }
+    }
+   },
+   "provider": "twitter",
+   "reposted_by": null
+  },
+  {
+   "type": "status",
+   "url": "https://x.com/b4s7s3/status/2116303950827884714",
+   "id": "2116303950827884714",
+   "text": "https://x.com/b4s7s3/status/2116303473658769539",
+   "raw_text": {
+    "text": "https://t.co/GOdLz88taS",
+    "display_text_range": [
+     0,
+     23
+    ],
+    "facets": [
+     {
+      "type": "url",
+      "indices": [
+       0,
+       23
+      ],
+      "original": "https://t.co/GOdLz88taS",
+      "replacement": "https://x.com/b4s7s3/status/2116303473658769539",
+      "display": "x.com/b4s7s3/status/…"
+     }
+    ]
+   },
+   "author": {
+    "screen_name": "b4s7s3",
+    "url": "https://x.com/b4s7s3",
+    "id": "2090801756053876736",
+    "followers": 2900,
+    "following": 511,
+    "likes": 2870,
+    "media_count": 128,
+    "statuses": 4192,
+    "name": "ペレ",
+    "description": "最後の1行で、物語がひっくり返る|夫婦の秘密、家族の嘘、職場の裏切り。|人間関係のドロドロや大どんでん返しが好きな人へ。|1分で読める衝撃の創作ストーリーを毎日投稿|まずは固定ポストから。",
+    "raw_description": {
+     "text": "最後の1行で、物語がひっくり返る|夫婦の秘密、家族の嘘、職場の裏切り。|人間関係のドロドロや大どんでん返しが好きな人へ。|1分で読める衝撃の創作ストーリーを毎日投稿|まずは固定ポストから。",
+     "facets": []
+    },
+    "location": "",
+    "banner_url": "https://pbs.twimg.com/profile_banners/2090801756053876736/1789953703",
+    "avatar_url": "https://pbs.twimg.com/profile_images/2104201936048467968/xD8RH0ol_200x200.jpg",
+    "joined": "Fri Aug 21 14:02:38 +0000 2026",
+    "protected": false,
+    "website": null,
+    "verification": {
+     "verified": true,
+     "verified_at": null,
+     "type": "individual"
+    },
+    "type": "profile"
+   },
+   "replies": 0,
+   "reposts": 0,
+   "likes": 1,
+   "bookmarks": 0,
+   "quotes": 0,
+   "embed_card": "tweet",
+   "created_at": "Fri Oct 30 22:59:15 +0000 2026",
+   "created_timestamp": 1793401155,
+   "possibly_sensitive": false,
+   "views": 1097,
+   "is_note_tweet": false,
+   "community_note": null,
+   "lang": null,
+   "replying_to": {
+    "screen_name": "b4s7s3",
+    "status": "2116278220983288267",
+    "url": "https://x.com/b4s7s3/status/2116278220983288267",
+    "profile_url": "https://x.com/b4s7s3"
+   },
+   "media": {},
+   "quote": {
+    "type": "status",
+    "url": "https://x.com/b4s7s3/status/2116303473658769539",
+    "id": "2116303473658769539",
+    "text": "今日はハロウィン。\n\n今朝、夫のカバンから子ども用の魔女の帽子が出てきた。\n\n一緒に入っていた手紙には、\n\n「パパ、今年も会いに来てね」\n\n……え？\n\nうちには子どもがいない。\n\n結婚して5年。\n\n夫から子どもがいるなんて聞いたこともなかった。\n\n私「これ、誰の？」\n\n夫「……勝手に見たの？」\n\n私「パパって書いてあるんだけど」\n\n夫「会社のイベントで使うんだよ」\n\n私「じゃあ、この手紙は？」\n\n夫「子どもたちからもらっただけ」\n\nそう言って、夫はカバンを取り上げた。\n\nそういえば夫は毎年、ハロウィンだけ必ず有休を取っていた。\n\n私「今日も会社のイベント？」\n\n夫「……そうだよ」\n\nでも、夫のスマホに届いた通知を見てしまった。\n\n『あおい、朝からパパを待ってます』\n\n送り主は、知らない女性だった。",
+    "raw_text": {
+     "text": "今日はハロウィン。\n\n今朝、夫のカバンから子ども用の魔女の帽子が出てきた。\n\n一緒に入っていた手紙には、\n\n「パパ、今年も会いに来てね」\n\n……え？\n\nうちには子どもがいない。\n\n結婚して5年。\n\n夫から子どもがいるなんて聞いたこともなかった。\n\n私「これ、誰の？」\n\n夫「……勝手に見たの？」\n\n私「パパって書いてあるんだけど」\n\n夫「会社のイベントで使うんだよ」\n\n私「じゃあ、この手紙は？」\n\n夫「子どもたちからもらっただけ」\n\nそう言って、夫はカバンを取り上げた。\n\nそういえば夫は毎年、ハロウィンだけ必ず有休を取っていた。\n\n私「今日も会社のイベント？」\n\n夫「……そうだよ」\n\nでも、夫のスマホに届いた通知を見てしまった。\n\n『あおい、朝からパパを待ってます』\n\n送り主は、知らない女性だった。",
+     "display_text_range": [
+      0,
+      353
+     ],
+     "facets": []
+    },
+    "author": {
+     "screen_name": "b4s7s3",
+     "url": "https://x.com/b4s7s3",
+     "id": "2090801756053876736",
+     "followers": 2900,
+     "following": 511,
+     "likes": 2870,
+     "media_count": 128,
+     "statuses": 4192,
+     "name": "ペレ",
+     "description": "最後の1行で、物語がひっくり返る|夫婦の秘密、家族の嘘、職場の裏切り。|人間関係のドロドロや大どんでん返しが好きな人へ。|1分で読める衝撃の創作ストーリーを毎日投稿|まずは固定ポストから。",
+     "raw_description": {
+      "text": "最後の1行で、物語がひっくり返る|夫婦の秘密、家族の嘘、職場の裏切り。|人間関係のドロドロや大どんでん返しが好きな人へ。|1分で読める衝撃の創作ストーリーを毎日投稿|まずは固定ポストから。",
+      "facets": []
+     },
+     "location": "",
+     "banner_url": "https://pbs.twimg.com/profile_banners/2090801756053876736/1789953703",
+     "avatar_url": "https://pbs.twimg.com/profile_images/2104201936048467968/xD8RH0ol_200x200.jpg",
+     "joined": "Fri Aug 21 14:02:38 +0000 2026",
+     "protected": false,
+     "website": null,
+     "verification": {
+      "verified": true,
+      "verified_at": null,
+      "type": "individual"
+     },
+     "type": "profile"
+    },
+    "replies": 1,
+    "reposts": 1,
+    "likes": 2,
+    "bookmarks": 0,
+    "quotes": 1,
+    "embed_card": "tweet",
+    "created_at": "Fri Oct 30 22:57:21 +0000 2026",
+    "created_timestamp": 1793401041,
+    "views": 15472,
+    "is_note_tweet": true,
+    "community_note": null,
+    "lang": "ja",
+    "replying_to": null,
+    "media": {},
+    "provider": "twitter",
+    "reposted_by": null
+   },
+   "provider": "twitter",
+   "reposted_by": null
+  }
+ ],
+ "author": {
+  "screen_name": "b4s7s3",
+  "url": "https://x.com/b4s7s3",
+  "id": "2090801756053876736",
+  "followers": 2900,
+  "following": 511,
+  "likes": 2870,
+  "media_count": 128,
+  "statuses": 4192,
+  "name": "ペレ",
+  "description": "最後の1行で、物語がひっくり返る|夫婦の秘密、家族の嘘、職場の裏切り。|人間関係のドロドロや大どんでん返しが好きな人へ。|1分で読める衝撃の創作ストーリーを毎日投稿|まずは固定ポストから。",
+  "raw_description": {
+   "text": "最後の1行で、物語がひっくり返る|夫婦の秘密、家族の嘘、職場の裏切り。|人間関係のドロドロや大どんでん返しが好きな人へ。|1分で読める衝撃の創作ストーリーを毎日投稿|まずは固定ポストから。",
+   "facets": []
+  },
+  "location": "",
+  "banner_url": "https://pbs.twimg.com/profile_banners/2090801756053876736/1789953703",
+  "avatar_url": "https://pbs.twimg.com/profile_images/2104201936048467968/xD8RH0ol_200x200.jpg",
+  "joined": "Fri Aug 21 14:02:38 +0000 2026",
+  "protected": false,
+  "website": null,
+  "verification": {
+   "verified": true,
+   "verified_at": null,
+   "type": "individual"
+  },
+  "type": "profile"
+ },
+ "code": 200
+}

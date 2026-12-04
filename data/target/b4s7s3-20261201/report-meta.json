@@ -1,0 +1,46 @@
+{
+ "account": {
+  "handle": "b4s7s3",
+  "id": "2090801756053876736",
+  "display_name": "ペレ",
+  "profile_url": "https://x.com/b4s7s3",
+  "reported_status_count_at_capture": 4184,
+  "followers": 2899,
+  "following": 511,
+  "joined": "Fri Aug 21 14:02:38 +0000 2026",
+  "description": "最後の1行で、物語がひっくり返る|夫婦の秘密、家族の嘘、職場の裏切り。|人間関係のドロドロや大どんでん返しが好きな人へ。|1分で読める衝撃の創作ストーリーを毎日投稿|まずは固定ポストから。"
+ },
+ "source": {
+  "provider": "FxTwitter public API",
+  "endpoint": "https://api.fxtwitter.com/2/profile/id:2090801756053876736/statuses",
+  "parameters": {
+   "count": 100,
+   "with_replies": "1",
+   "profile_ref": "id:2090801756053876736"
+  },
+  "row_semantics": "with_replies=1 embeds the replied-to parent post as an extra row, so each reply consumes two rows; with_replies=0 returns posts plus reposts and no parents.",
+  "client_authentication": "none; no cookies, tokens, or API keys are sent",
+  "raw_pages": "source/pages/page-*.json",
+  "progress": "source/progress.json"
+ },
+ "collection": {
+  "started_at_utc": "2026-12-01T06:31:11.585290+00:00",
+  "finished_at_utc": "2026-12-01T06:40:46.394572+00:00",
+  "page_count": 164,
+  "timeline_rows": 3775,
+  "unique_timeline_statuses": 2350,
+  "duplicate_rows": 1425,
+  "authored_statuses": 920,
+  "reply_count": 769,
+  "original_count": 151,
+  "reposts_excluded": 1383,
+  "oldest_timestamp": 1791805701,
+  "newest_timestamp": 1796083722,
+  "reported_vs_observed_ratio": 0.2199,
+  "api_cursor_exhausted": false,
+  "termination_reason": "empty_page_with_continuation_cursor",
+  "window_since": null,
+  "before_window_dropped": 0
+ },
+ "coverage_note": "termination_reason='empty_page_with_continuation_cursor'; api_cursor_exhausted=False. Third-party upstream, not the owner's official export. Deleted, withheld, protected, or upstream-omitted posts may be absent; do not describe this as a guaranteed complete archive."
+}
