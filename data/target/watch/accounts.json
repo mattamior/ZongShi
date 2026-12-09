@@ -1,0 +1,15 @@
+{
+  "note": "Accounts archived by scripts/watch_accounts.py. IDs are resolved once from the profile endpoint and verified on every run.",
+  "accounts": [
+    {
+      "handle": "Langbaby719",
+      "id": "2125374998651314176",
+      "slug": "langbaby719"
+    },
+    {
+      "handle": "Wolfbaby719",
+      "id": "2122322374867697664",
+      "slug": "wolfbaby719"
+    }
+  ]
+}

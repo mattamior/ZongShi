@@ -1,0 +1,228 @@
+{
+ "profile": {
+  "handle": "suikakoori",
+  "id": "1597121178933477376",
+  "display_name": "西瓜冰",
+  "profile_url": "https://x.com/suikakoori",
+  "reported_status_count_at_capture": 85,
+  "followers": 357607,
+  "following": 30,
+  "joined": "Mon Nov 28 06:52:26 +0000 2022"
+ },
+ "coverage": {
+  "live_posts": 84,
+  "reported_statuses": 85,
+  "deleted_recovered": 10,
+  "archive_posts": 91,
+  "first_post": "2024-08-28T01:20:28+00:00",
+  "last_post": "2026-11-30T05:08:09+00:00",
+  "span_days": 824.2,
+  "termination_reason": "empty_page_with_continuation_cursor",
+  "api_cursor_exhausted": false
+ },
+ "cadence": {
+  "posts_per_week": 0.71,
+  "gap_median_days": 5.3,
+  "gap_mean_days": 9.9,
+  "gap_max_days": 91.0,
+  "by_year": {
+   "2024": 9,
+   "2025": 40,
+   "2026": 35
+  }
+ },
+ "engagement": {
+  "sum_views": 31130469,
+  "sum_likes": 894268,
+  "sum_reposts": 26715,
+  "sum_bookmarks": 119674,
+  "sum_quotes": 367,
+  "views_median": 277484,
+  "likes_median": 7922,
+  "views_max": 1810735,
+  "likes_max": 63974,
+  "like_rate_median_pct": 2.87,
+  "bookmark_rate_median_pct": 0.35,
+  "repost_rate_median_pct": 0.07
+ },
+ "by_year": {
+  "2024": {
+   "n": 9,
+   "views_median": 718637,
+   "likes_median": 14280,
+   "like_rate_median_pct": 1.71
+  },
+  "2025": {
+   "n": 40,
+   "views_median": 374013,
+   "likes_median": 9672,
+   "like_rate_median_pct": 2.85
+  },
+  "2026": {
+   "n": 35,
+   "views_median": 124163,
+   "likes_median": 4045,
+   "like_rate_median_pct": 3.06
+  }
+ },
+ "by_media_type": {
+  "photo": {
+   "n": 75,
+   "views_median": 316915,
+   "likes_median": 8168
+  },
+  "video": {
+   "n": 9,
+   "views_median": 181953,
+   "likes_median": 5989
+  }
+ },
+ "by_hour_cst": {
+  "21": {
+   "n": 17,
+   "views_median": 378535,
+   "likes_median": 7982
+  },
+  "18": {
+   "n": 13,
+   "views_median": 426073,
+   "likes_median": 13433
+  },
+  "00": {
+   "n": 13,
+   "views_median": 275839,
+   "likes_median": 8472
+  },
+  "15": {
+   "n": 13,
+   "views_median": 165866,
+   "likes_median": 5306
+  },
+  "12": {
+   "n": 12,
+   "views_median": 276847,
+   "likes_median": 7444
+  },
+  "09": {
+   "n": 6,
+   "views_median": 255665,
+   "likes_median": 7329
+  },
+  "03": {
+   "n": 5,
+   "views_median": 206588,
+   "likes_median": 9027
+  },
+  "06": {
+   "n": 5,
+   "views_median": 255644,
+   "likes_median": 7155
+  }
+ },
+ "by_weekday_cst": {
+  "Sat": {
+   "n": 19,
+   "views_median": 255644,
+   "likes_median": 7982
+  },
+  "Sun": {
+   "n": 16,
+   "views_median": 367511,
+   "likes_median": 9353
+  },
+  "Wed": {
+   "n": 15,
+   "views_median": 309277,
+   "likes_median": 8891
+  },
+  "Mon": {
+   "n": 15,
+   "views_median": 181953,
+   "likes_median": 7027
+  },
+  "Fri": {
+   "n": 11,
+   "views_median": 256831,
+   "likes_median": 5648
+  },
+  "Thu": {
+   "n": 5,
+   "views_median": 507965,
+   "likes_median": 5005
+  },
+  "Tue": {
+   "n": 3,
+   "views_median": 257731,
+   "likes_median": 10971
+  }
+ },
+ "top_views": [
+  {
+   "id": "1897261685377061347",
+   "date": "2025-03-05",
+   "views": 1810735,
+   "likes": 63974,
+   "reposts": 2112
+  },
+  {
+   "id": "1830216739906580648",
+   "date": "2024-09-01",
+   "views": 1653300,
+   "likes": 25639,
+   "reposts": 757
+  },
+  {
+   "id": "1832395317901492372",
+   "date": "2024-09-07",
+   "views": 1437849,
+   "likes": 45516,
+   "reposts": 1881
+  },
+  {
+   "id": "1832145237386654083",
+   "date": "2024-09-06",
+   "views": 1290651,
+   "likes": 22076,
+   "reposts": 695
+  },
+  {
+   "id": "1886997682742583724",
+   "date": "2025-02-05",
+   "views": 1144524,
+   "likes": 36431,
+   "reposts": 1104
+  }
+ ],
+ "top_likes": [
+  {
+   "id": "1897261685377061347",
+   "date": "2025-03-05",
+   "views": 1810735,
+   "likes": 63974
+  },
+  {
+   "id": "2065769991941898681",
+   "date": "2026-06-13",
+   "views": 530548,
+   "likes": 60603
+  },
+  {
+   "id": "1832395317901492372",
+   "date": "2024-09-07",
+   "views": 1437849,
+   "likes": 45516
+  },
+  {
+   "id": "1886997682742583724",
+   "date": "2025-02-05",
+   "views": 1144524,
+   "likes": 36431
+  },
+  {
+   "id": "1830216739906580648",
+   "date": "2024-09-01",
+   "views": 1653300,
+   "likes": 25639
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+  "https://video.twimg.com/amplify_video/2124389885893312512/vid/avc1/320x568/sXTgoVXmmJ_ydDRK.mp4": {
+    "attempts": 6,
+    "last_try_utc": "2026-12-06T04:03:14+00:00",
+    "kind": "video",
+    "name": "2124408289060683798_1.mp4",
+    "source_url": "https://video.twimg.com/amplify_video/2124389885893312512/vid/avc1/320x568/sXTgoVXmmJ_ydDRK.mp4",
+    "status": "permanent",
+    "error": "download failed: HTTP Error 403: Forbidden"
+  },
+  "https://video.twimg.com/amplify_video/2124389885893312512/vid/avc1/320x568/sXTgoVXmmJ_ydDRK.mp4#poster": {
+    "source_url": "https://pbs.twimg.com/amplify_video_thumb/2124389885893312512/img/GZitAQvKCEFca_Hk.jpg",
+    "status": "ok",
+    "file": "media/2124408289060683798_1_poster.jpg",
+    "bytes": 87266,
+    "last_try_utc": "2026-12-05T01:41:09+00:00",
+    "error": null,
+    "sha256": "ec430cbce8ac2e0add17b01277a5b0ee3e389403b4d7b762123ef909ef7153db"
+  }
+}

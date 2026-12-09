@@ -1,0 +1,257 @@
+{
+  "generated_at_utc": "2026-12-09T06:00:55+00:00",
+  "account": {
+    "handle": "Langbaby719",
+    "id": "2125374998651314176"
+  },
+  "sources": {
+    "x-sou": "https://x-sou.com/en/u/Langbaby719",
+    "wayback": "https://web.archive.org/web/*/twitter.com/Langbaby719/status/*"
+  },
+  "note": "Posts were deleted from the live timeline; rows are recovered copies, not live captures.",
+  "post_count": 7,
+  "posts": [
+    {
+      "id": "2125941040989470839",
+      "created_at": "2026-11-26T13:09:00+00:00",
+      "created_unix": 1795698540,
+      "text": "那些看不起我的终将被我炸出来而后悔",
+      "url": "https://x.com/Langbaby719/status/2125941040989470839",
+      "source": "x-sou mirror",
+      "in_reply_to": null,
+      "metrics": {},
+      "first_seen_utc": "2026-12-04T08:27:49+00:00",
+      "media": [
+        {
+          "type": "video",
+          "source_url": "https://video.twimg.com/amplify_video/2125939605627453441/vid/avc1/2160x3840/90JcjC1DZYYHf6YY.mp4",
+          "file": "media/2125941040989470839_1.mp4",
+          "bytes": 26075188,
+          "sha256": "ff5e27c16e1b7a43ecaac92df728af72f651b35d0ee6309df279bafdd45015d0",
+          "width": 2160,
+          "height": 3840,
+          "status": "ok",
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "2127007615754608914",
+      "created_at": "2026-11-29T11:51:48.000Z",
+      "created_unix": 1795953108,
+      "text": "嘻嘻 https://t.co/Sz6OtMk75K",
+      "url": "https://x.com/Langbaby719/status/2127007615754608914",
+      "source": "wayback machine",
+      "in_reply_to": null,
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "first_seen_utc": "2026-12-04T08:35:29+00:00",
+      "media": [
+        {
+          "type": "video",
+          "source_url": "https://video.twimg.com/amplify_video/2127007557185318913/vid/avc1/1080x1920/hI7fwd-rmrPa24Ql.mp4",
+          "file": "media/2127007615754608914_1.mp4",
+          "bytes": 8065705,
+          "sha256": "535a636fb5eb8be1e3e543e2dfa0159a356da7c9a937186e3f0675251d15a093",
+          "width": 1080,
+          "height": 1920,
+          "status": "ok",
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "2127004067935502574",
+      "created_at": "2026-11-29T11:37:42.000Z",
+      "created_unix": 1795952262,
+      "text": "嘻嘻 https://t.co/fuwBk5SOa3",
+      "url": "https://x.com/Langbaby719/status/2127004067935502574",
+      "source": "wayback machine",
+      "in_reply_to": null,
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "first_seen_utc": "2026-12-04T08:35:36+00:00",
+      "media": [
+        {
+          "type": "video",
+          "source_url": "https://video.twimg.com/amplify_video/2127003961039495168/vid/avc1/720x1280/sEgaWldPuvfpqXIH.mp4",
+          "file": "media/2127004067935502574_1.mp4",
+          "bytes": 2420086,
+          "sha256": "ddef2c70a0a4c7920206ba0c650cd6ba5b489644b3f33f47aee93dc6bcc42bd9",
+          "width": 2160,
+          "height": 3840,
+          "status": "ok",
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "2126988623438655959",
+      "created_at": "2026-11-29T10:36:20.000Z",
+      "created_unix": 1795948580,
+      "text": "榨干你 https://t.co/2gjvIYLsd1",
+      "url": "https://x.com/Langbaby719/status/2126988623438655959",
+      "source": "wayback machine",
+      "in_reply_to": null,
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "first_seen_utc": "2026-12-04T08:35:38+00:00",
+      "media": [
+        {
+          "type": "video",
+          "source_url": "https://video.twimg.com/amplify_video/2126988557575434240/vid/avc1/480x852/N2fvWy4XRBNf4IQs.mp4",
+          "file": "media/2126988623438655959_1.mp4",
+          "bytes": 505259,
+          "sha256": "6dbc425382a8328dc460389fab9a5170666f672c776f200a5252af1bb9d2d4e3",
+          "width": 2160,
+          "height": 3840,
+          "status": "ok",
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "2125954887280390228",
+      "created_at": "2026-11-26T14:08:38.000Z",
+      "created_unix": 1795702118,
+      "text": "来吧 https://t.co/Y2qr0fEWrR",
+      "url": "https://x.com/Langbaby719/status/2125954887280390228",
+      "source": "wayback machine",
+      "in_reply_to": null,
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "first_seen_utc": "2026-12-04T08:35:39+00:00",
+      "media": [
+        {
+          "type": "video",
+          "source_url": "https://video.twimg.com/amplify_video/2125954761795272704/vid/avc1/480x852/Bt1H_2L7Z30wCDNa.mp4",
+          "file": "media/2125954887280390228_1.mp4",
+          "bytes": 293591,
+          "sha256": "bbf8fc6596fb68e4fb1535da22d07c15a21b463ebc17d11b4d827deed7c14aa3",
+          "width": 2160,
+          "height": 3840,
+          "status": "ok",
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "2129140255706234937",
+      "created_at": "2026-12-05T09:06:09.000Z",
+      "created_unix": 1796461569,
+      "text": "RT @Langzai719: 最后一秒炸昏你 https://t.co/9zJGbC5qNg",
+      "url": "https://x.com/Langbaby719/status/2129140255706234937",
+      "source": "wayback machine",
+      "repost": true,
+      "repost_of": "2129136211608625251",
+      "repost_of_handle": "Langzai719",
+      "in_reply_to": null,
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 8
+      },
+      "first_seen_utc": "2026-12-08T07:00:55+00:00",
+      "media": [
+        {
+          "type": "video",
+          "source_url": "https://video.twimg.com/amplify_video/2129136170336681985/vid/avc1/1080x1920/sBK1BUBB4Q8c6mnc.mp4",
+          "file": null,
+          "bytes": null,
+          "sha256": null,
+          "width": 1080,
+          "height": 1920,
+          "status": "skipped",
+          "error": null,
+          "note": "repost; video not downloaded"
+        },
+        {
+          "type": "photo",
+          "source_url": "https://pbs.twimg.com/amplify_video_thumb/2129136170336681985/img/qiupTkWXTwjTOhuY.jpg",
+          "file": "media/2129140255706234937_1_poster.jpg",
+          "bytes": 70515,
+          "sha256": "59f4d8903f984dcac2c2afc2329c32c0af97f9f801b27ac5ec7b9aa208e360ff",
+          "width": null,
+          "height": null,
+          "status": "ok",
+          "error": null,
+          "note": "poster only; retweeted video not stored"
+        }
+      ]
+    },
+    {
+      "id": "2128861592699945291",
+      "created_at": "2026-12-04T14:38:50.000Z",
+      "created_unix": 1796395130,
+      "text": "RT @Langbao666: 因为这个体质偷偷自卑好久了🥺 https://t.co/aWREV3Ww5e",
+      "url": "https://x.com/Langbaby719/status/2128861592699945291",
+      "source": "wayback machine",
+      "repost": true,
+      "repost_of": "2128860275483021373",
+      "repost_of_handle": "Langbao666",
+      "in_reply_to": null,
+      "metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 4
+      },
+      "first_seen_utc": "2026-12-08T07:00:55+00:00",
+      "media": [
+        {
+          "type": "video",
+          "source_url": "https://video.twimg.com/amplify_video/2128860167844646912/vid/avc1/2160x3840/EwoyvebbsndBnAPj.mp4",
+          "file": null,
+          "bytes": null,
+          "sha256": null,
+          "width": 2160,
+          "height": 3840,
+          "status": "skipped",
+          "error": null,
+          "note": "repost; video not downloaded"
+        },
+        {
+          "type": "photo",
+          "source_url": "https://pbs.twimg.com/amplify_video_thumb/2128860167844646912/img/5euhT1smeMr830W1.jpg",
+          "file": "media/2128861592699945291_1_poster.jpg",
+          "bytes": 67740,
+          "sha256": "a2e31c120100a1963700e7731a138d22db200f235eba798a561e6b8998ecd675",
+          "width": null,
+          "height": null,
+          "status": "ok",
+          "error": null,
+          "note": "poster only; retweeted video not stored"
+        }
+      ]
+    }
+  ]
+}

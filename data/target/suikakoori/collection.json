@@ -1,0 +1,45 @@
+{
+  "account": {
+    "handle": "suikakoori",
+    "id": "1597121178933477376",
+    "display_name": "西瓜冰",
+    "profile_url": "https://x.com/suikakoori",
+    "reported_status_count_at_capture": 85,
+    "followers": 357607,
+    "following": 30,
+    "joined": "Mon Nov 28 06:52:26 +0000 2022"
+  },
+  "source": {
+    "provider": "FxTwitter public API",
+    "endpoint": "https://api.fxtwitter.com/2/profile/id:1597121178933477376/statuses",
+    "parameters": {
+      "count": 100,
+      "with_replies": "1",
+      "profile_ref": "id:1597121178933477376"
+    },
+    "row_semantics": "with_replies=1 embeds the replied-to parent post as an extra row, so each reply consumes two rows; with_replies=0 returns posts plus reposts and no parents.",
+    "client_authentication": "none; no cookies, tokens, or API keys are sent",
+    "raw_pages": "source/pages/page-*.json",
+    "progress": "source/progress.json"
+  },
+  "collection": {
+    "started_at_utc": "2026-12-04T06:55:06.924027+00:00",
+    "finished_at_utc": "2026-12-04T06:55:18.062373+00:00",
+    "page_count": 6,
+    "timeline_rows": 85,
+    "unique_timeline_statuses": 84,
+    "duplicate_rows": 1,
+    "authored_statuses": 83,
+    "reply_count": 0,
+    "original_count": 83,
+    "reposts_excluded": 1,
+    "oldest_timestamp": 1724808028,
+    "newest_timestamp": 1796015289,
+    "reported_vs_observed_ratio": 0.9765,
+    "api_cursor_exhausted": false,
+    "termination_reason": "empty_page_with_continuation_cursor",
+    "window_since": null,
+    "before_window_dropped": 0
+  },
+  "coverage_note": "termination_reason='empty_page_with_continuation_cursor'; api_cursor_exhausted=False. Third-party upstream, not the owner's official export. Deleted, withheld, protected, or upstream-omitted posts may be absent; do not describe this as a guaranteed complete archive."
+}

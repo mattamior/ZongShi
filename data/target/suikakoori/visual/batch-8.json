@@ -1,0 +1,28 @@
+[
+ {
+  "id": "2130205048479289639",
+  "set_size": 1,
+  "desc": "米色墙前，黑短发女生穿黑色亮面高领拉链上衣与黑色皮质短裤、黑色过膝长靴，配珍珠耳线，双手背在身后正面站立。",
+  "subject_count": 1,
+  "face_visible": "full",
+  "framing": "full",
+  "setting": "studio_backdrop",
+  "setting_detail": "米色素墙与吊顶边缘，没有其他环境元素",
+  "wardrobe": "leather",
+  "outfit_detail": "黑色亮面高领拉链紧身上衣、黑色皮质短裤、黑色过膝长靴，右腿一条黑色腿环",
+  "hair": "黑色齐刘海短发 Bob，长斜刘海遮住一侧眼睛",
+  "makeup": "heavy",
+  "pose": "正面站立，双手背在身后，上身略微向后仰",
+  "gaze": "at_camera",
+  "light": "soft_indoor",
+  "color": "warm",
+  "props": ["珍珠耳线"],
+  "text_in_image": "",
+  "mood": "cool",
+  "ai_generated": "ai",
+  "ai_confidence": "high",
+  "ai_evidence": "皮衣高光与褶皱走向不连续、拉链轨道和门襟对不齐；短裤下缘的腿环带子直接融进大腿皮肤；腰臀过渡没有骨骼结构，皮肤零毛孔",
+  "hook": "全黑皮装加过膝靴的硬朗造型，配冷脸直视",
+  "stage": "third_person"
+ }
+]

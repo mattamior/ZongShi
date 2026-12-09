@@ -4,3 +4,13 @@ site/dist/
 
 # 交付压缩包（由 docs/ 重新打包即可）
 b4s7s3-posts-2026-12-01.zip
+
+# 持续抓取的运行锁
+data/target/watch/*/.lock
+
+# 采集媒体（原图 / 最高码率视频）体积大，只留本地不入库；元数据与清单照常提交
+data/target/**/*.jpg
+data/target/**/*.jpeg
+data/target/**/*.png
+data/target/**/*.webp
+data/target/**/*.mp4

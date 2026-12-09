@@ -1,0 +1,45 @@
+{
+  "account": {
+    "handle": "btcmos",
+    "id": "1865722200185307136",
+    "display_name": "香港老雷",
+    "profile_url": "https://x.com/btcmos",
+    "reported_status_count_at_capture": 10287,
+    "followers": 73299,
+    "following": 39027,
+    "joined": "Sun Dec 08 11:37:14 +0000 2024"
+  },
+  "source": {
+    "provider": "FxTwitter public API",
+    "endpoint": "https://api.fxtwitter.com/2/profile/id:1865722200185307136/statuses",
+    "parameters": {
+      "count": 100,
+      "with_replies": "0",
+      "profile_ref": "id:1865722200185307136"
+    },
+    "row_semantics": "with_replies=1 embeds the replied-to parent post as an extra row, so each reply consumes two rows; with_replies=0 returns posts plus reposts and no parents.",
+    "client_authentication": "none; no cookies, tokens, or API keys are sent",
+    "raw_pages": "source/pages/page-*.json",
+    "progress": "source/progress.json"
+  },
+  "collection": {
+    "started_at_utc": "2026-12-09T03:59:02.895125+00:00",
+    "finished_at_utc": "2026-12-09T04:00:21.348677+00:00",
+    "page_count": 39,
+    "timeline_rows": 687,
+    "unique_timeline_statuses": 662,
+    "duplicate_rows": 25,
+    "authored_statuses": 659,
+    "reply_count": 225,
+    "original_count": 434,
+    "reposts_excluded": 0,
+    "oldest_timestamp": 1794273170,
+    "newest_timestamp": 1796784007,
+    "reported_vs_observed_ratio": 0.0641,
+    "api_cursor_exhausted": false,
+    "termination_reason": "since_reached",
+    "window_since": "2026-11-10",
+    "before_window_dropped": 3
+  },
+  "coverage_note": "termination_reason='since_reached'; api_cursor_exhausted=False. Third-party upstream, not the owner's official export. Deleted, withheld, protected, or upstream-omitted posts may be absent; do not describe this as a guaranteed complete archive."
+}
