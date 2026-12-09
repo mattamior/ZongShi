@@ -1,0 +1,1083 @@
+{
+ "status": {
+  "type": "status",
+  "url": "https://x.com/b4s7s3/status/2123007661235200312",
+  "id": "2123007661235200312",
+  "text": "電車で分かる育ちの悪さ、、\n #ブルバ100",
+  "raw_text": {
+   "text": "電車で分かる育ちの悪さ、、\n #ブルバ100 https://t.co/C7vkg0rahP",
+   "display_text_range": [
+    0,
+    22
+   ],
+   "facets": [
+    {
+     "type": "hashtag",
+     "indices": [
+      15,
+      22
+     ],
+     "original": "ブルバ100"
+    },
+    {
+     "type": "media",
+     "indices": [
+      23,
+      46
+     ],
+     "id": "2123007639798099968",
+     "display": "pic.x.com/C7vkg0rahP",
+     "original": "https://t.co/C7vkg0rahP",
+     "replacement": "https://x.com/b4s7s3/status/2123007661235200312/photo/1"
+    },
+    {
+     "type": "media",
+     "indices": [
+      23,
+      46
+     ],
+     "id": "2123007639651291136",
+     "display": "pic.x.com/C7vkg0rahP",
+     "original": "https://t.co/C7vkg0rahP",
+     "replacement": "https://x.com/b4s7s3/status/2123007661235200312/photo/2"
+    },
+    {
+     "type": "media",
+     "indices": [
+      23,
+      46
+     ],
+     "id": "2123007639617683456",
+     "display": "pic.x.com/C7vkg0rahP",
+     "original": "https://t.co/C7vkg0rahP",
+     "replacement": "https://x.com/b4s7s3/status/2123007661235200312/photo/3"
+    },
+    {
+     "type": "media",
+     "indices": [
+      23,
+      46
+     ],
+     "id": "2123007639609372672",
+     "display": "pic.x.com/C7vkg0rahP",
+     "original": "https://t.co/C7vkg0rahP",
+     "replacement": "https://x.com/b4s7s3/status/2123007661235200312/photo/4"
+    },
+    {
+     "type": "media",
+     "indices": [
+      23,
+      46
+     ],
+     "id": "2123007639642882048",
+     "display": "pic.x.com/C7vkg0rahP",
+     "original": "https://t.co/C7vkg0rahP",
+     "replacement": "https://x.com/b4s7s3/status/2123007661235200312/photo/5"
+    },
+    {
+     "type": "media",
+     "indices": [
+      23,
+      46
+     ],
+     "id": "2123007639663837184",
+     "display": "pic.x.com/C7vkg0rahP",
+     "original": "https://t.co/C7vkg0rahP",
+     "replacement": "https://x.com/b4s7s3/status/2123007661235200312/photo/6"
+    },
+    {
+     "type": "media",
+     "indices": [
+      23,
+      46
+     ],
+     "id": "2123007639621918720",
+     "display": "pic.x.com/C7vkg0rahP",
+     "original": "https://t.co/C7vkg0rahP",
+     "replacement": "https://x.com/b4s7s3/status/2123007661235200312/photo/7"
+    },
+    {
+     "type": "media",
+     "indices": [
+      23,
+      46
+     ],
+     "id": "2123007639634501632",
+     "display": "pic.x.com/C7vkg0rahP",
+     "original": "https://t.co/C7vkg0rahP",
+     "replacement": "https://x.com/b4s7s3/status/2123007661235200312/photo/8"
+    },
+    {
+     "type": "media",
+     "indices": [
+      23,
+      46
+     ],
+     "id": "2123007639609389056",
+     "display": "pic.x.com/C7vkg0rahP",
+     "original": "https://t.co/C7vkg0rahP",
+     "replacement": "https://x.com/b4s7s3/status/2123007661235200312/photo/9"
+    },
+    {
+     "type": "media",
+     "indices": [
+      23,
+      46
+     ],
+     "id": "2123007639668117504",
+     "display": "pic.x.com/C7vkg0rahP",
+     "original": "https://t.co/C7vkg0rahP",
+     "replacement": "https://x.com/b4s7s3/status/2123007661235200312/photo/10"
+    }
+   ]
+  },
+  "author": {
+   "screen_name": "b4s7s3",
+   "url": "https://x.com/b4s7s3",
+   "id": "2090801756053876736",
+   "followers": 3016,
+   "following": 504,
+   "likes": 3101,
+   "media_count": 136,
+   "statuses": 4655,
+   "name": "ペレ",
+   "description": "最後の1行で、物語がひっくり返る|夫婦の秘密、家族の嘘、職場の裏切り。|人間関係のドロドロや大どんでん返しが好きな人へ。|1分で読める衝撃の創作ストーリーを毎日投稿|まずは固定ポストから。",
+   "raw_description": {
+    "text": "最後の1行で、物語がひっくり返る|夫婦の秘密、家族の嘘、職場の裏切り。|人間関係のドロドロや大どんでん返しが好きな人へ。|1分で読める衝撃の創作ストーリーを毎日投稿|まずは固定ポストから。",
+    "facets": []
+   },
+   "location": "",
+   "banner_url": "https://pbs.twimg.com/profile_banners/2090801756053876736/1789953703",
+   "avatar_url": "https://pbs.twimg.com/profile_images/2104201936048467968/xD8RH0ol_200x200.jpg",
+   "joined": "Fri Aug 21 14:02:38 +0000 2026",
+   "protected": false,
+   "website": null,
+   "verification": {
+    "verified": true,
+    "verified_at": null,
+    "type": "individual"
+   },
+   "type": "profile"
+  },
+  "replies": 2,
+  "reposts": 1,
+  "likes": 14,
+  "bookmarks": 1,
+  "quotes": 1,
+  "embed_card": "summary_large_image",
+  "created_at": "Wed Nov 18 10:57:24 +0000 2026",
+  "created_timestamp": 1794999444,
+  "possibly_sensitive": false,
+  "views": 282698,
+  "is_note_tweet": false,
+  "community_note": null,
+  "lang": "ja",
+  "replying_to": null,
+  "media": {
+   "all": [
+    {
+     "type": "photo",
+     "id": "2123007639798099968",
+     "url": "https://pbs.twimg.com/media/HXZwM0GbMAA2g7V.jpg?name=orig",
+     "width": 1254,
+     "height": 1254
+    },
+    {
+     "type": "photo",
+     "id": "2123007639651291136",
+     "url": "https://pbs.twimg.com/media/HXZwMzjbEAAFIvN.jpg?name=orig",
+     "width": 1254,
+     "height": 1254
+    },
+    {
+     "type": "photo",
+     "id": "2123007639617683456",
+     "url": "https://pbs.twimg.com/media/HXZwMzbaQAAJNSY.jpg?name=orig",
+     "width": 1254,
+     "height": 1254
+    },
+    {
+     "type": "photo",
+     "id": "2123007639609372672",
+     "url": "https://pbs.twimg.com/media/HXZwMzZbcAAvLqO.jpg?name=orig",
+     "width": 1254,
+     "height": 1254
+    },
+    {
+     "type": "photo",
+     "id": "2123007639642882048",
+     "url": "https://pbs.twimg.com/media/HXZwMzhawAApm26.jpg?name=orig",
+     "width": 1254,
+     "height": 1254
+    },
+    {
+     "type": "photo",
+     "id": "2123007639663837184",
+     "url": "https://pbs.twimg.com/media/HXZwMzmagAAzh8a.jpg?name=orig",
+     "width": 1254,
+     "height": 1254
+    },
+    {
+     "type": "photo",
+     "id": "2123007639621918720",
+     "url": "https://pbs.twimg.com/media/HXZwMzca4AAufTk.jpg?name=orig",
+     "width": 1254,
+     "height": 1254
+    },
+    {
+     "type": "photo",
+     "id": "2123007639634501632",
+     "url": "https://pbs.twimg.com/media/HXZwMzfa4AASt8a.jpg?name=orig",
+     "width": 1254,
+     "height": 1254
+    },
+    {
+     "type": "photo",
+     "id": "2123007639609389056",
+     "url": "https://pbs.twimg.com/media/HXZwMzZbsAAQmSB.jpg?name=orig",
+     "width": 1254,
+     "height": 1254
+    },
+    {
+     "type": "photo",
+     "id": "2123007639668117504",
+     "url": "https://pbs.twimg.com/media/HXZwMznb0AAAaoZ.jpg?name=orig",
+     "width": 1254,
+     "height": 1254
+    }
+   ],
+   "photos": [
+    {
+     "type": "photo",
+     "id": "2123007639798099968",
+     "url": "https://pbs.twimg.com/media/HXZwM0GbMAA2g7V.jpg?name=orig",
+     "width": 1254,
+     "height": 1254
+    },
+    {
+     "type": "photo",
+     "id": "2123007639651291136",
+     "url": "https://pbs.twimg.com/media/HXZwMzjbEAAFIvN.jpg?name=orig",
+     "width": 1254,
+     "height": 1254
+    },
+    {
+     "type": "photo",
+     "id": "2123007639617683456",
+     "url": "https://pbs.twimg.com/media/HXZwMzbaQAAJNSY.jpg?name=orig",
+     "width": 1254,
+     "height": 1254
+    },
+    {
+     "type": "photo",
+     "id": "2123007639609372672",
+     "url": "https://pbs.twimg.com/media/HXZwMzZbcAAvLqO.jpg?name=orig",
+     "width": 1254,
+     "height": 1254
+    },
+    {
+     "type": "photo",
+     "id": "2123007639642882048",
+     "url": "https://pbs.twimg.com/media/HXZwMzhawAApm26.jpg?name=orig",
+     "width": 1254,
+     "height": 1254
+    },
+    {
+     "type": "photo",
+     "id": "2123007639663837184",
+     "url": "https://pbs.twimg.com/media/HXZwMzmagAAzh8a.jpg?name=orig",
+     "width": 1254,
+     "height": 1254
+    },
+    {
+     "type": "photo",
+     "id": "2123007639621918720",
+     "url": "https://pbs.twimg.com/media/HXZwMzca4AAufTk.jpg?name=orig",
+     "width": 1254,
+     "height": 1254
+    },
+    {
+     "type": "photo",
+     "id": "2123007639634501632",
+     "url": "https://pbs.twimg.com/media/HXZwMzfa4AASt8a.jpg?name=orig",
+     "width": 1254,
+     "height": 1254
+    },
+    {
+     "type": "photo",
+     "id": "2123007639609389056",
+     "url": "https://pbs.twimg.com/media/HXZwMzZbsAAQmSB.jpg?name=orig",
+     "width": 1254,
+     "height": 1254
+    },
+    {
+     "type": "photo",
+     "id": "2123007639668117504",
+     "url": "https://pbs.twimg.com/media/HXZwMznb0AAAaoZ.jpg?name=orig",
+     "width": 1254,
+     "height": 1254
+    }
+   ],
+   "mosaic": {
+    "type": "mosaic_photo",
+    "formats": {
+     "jpeg": "https://mosaic.fxtwitter.com/jpeg/2123007661235200312/HXZwM0GbMAA2g7V/HXZwMzjbEAAFIvN/HXZwMzbaQAAJNSY/HXZwMzZbcAAvLqO",
+     "webp": "https://mosaic.fxtwitter.com/webp/2123007661235200312/HXZwM0GbMAA2g7V/HXZwMzjbEAAFIvN/HXZwMzbaQAAJNSY/HXZwMzZbcAAvLqO"
+    }
+   }
+  },
+  "provider": "twitter",
+  "reposted_by": null
+ },
+ "thread": [
+  {
+   "type": "status",
+   "url": "https://x.com/b4s7s3/status/2123007661235200312",
+   "id": "2123007661235200312",
+   "text": "電車で分かる育ちの悪さ、、\n #ブルバ100",
+   "raw_text": {
+    "text": "電車で分かる育ちの悪さ、、\n #ブルバ100 https://t.co/C7vkg0rahP",
+    "display_text_range": [
+     0,
+     22
+    ],
+    "facets": [
+     {
+      "type": "hashtag",
+      "indices": [
+       15,
+       22
+      ],
+      "original": "ブルバ100"
+     },
+     {
+      "type": "media",
+      "indices": [
+       23,
+       46
+      ],
+      "id": "2123007639798099968",
+      "display": "pic.x.com/C7vkg0rahP",
+      "original": "https://t.co/C7vkg0rahP",
+      "replacement": "https://x.com/b4s7s3/status/2123007661235200312/photo/1"
+     },
+     {
+      "type": "media",
+      "indices": [
+       23,
+       46
+      ],
+      "id": "2123007639651291136",
+      "display": "pic.x.com/C7vkg0rahP",
+      "original": "https://t.co/C7vkg0rahP",
+      "replacement": "https://x.com/b4s7s3/status/2123007661235200312/photo/2"
+     },
+     {
+      "type": "media",
+      "indices": [
+       23,
+       46
+      ],
+      "id": "2123007639617683456",
+      "display": "pic.x.com/C7vkg0rahP",
+      "original": "https://t.co/C7vkg0rahP",
+      "replacement": "https://x.com/b4s7s3/status/2123007661235200312/photo/3"
+     },
+     {
+      "type": "media",
+      "indices": [
+       23,
+       46
+      ],
+      "id": "2123007639609372672",
+      "display": "pic.x.com/C7vkg0rahP",
+      "original": "https://t.co/C7vkg0rahP",
+      "replacement": "https://x.com/b4s7s3/status/2123007661235200312/photo/4"
+     },
+     {
+      "type": "media",
+      "indices": [
+       23,
+       46
+      ],
+      "id": "2123007639642882048",
+      "display": "pic.x.com/C7vkg0rahP",
+      "original": "https://t.co/C7vkg0rahP",
+      "replacement": "https://x.com/b4s7s3/status/2123007661235200312/photo/5"
+     },
+     {
+      "type": "media",
+      "indices": [
+       23,
+       46
+      ],
+      "id": "2123007639663837184",
+      "display": "pic.x.com/C7vkg0rahP",
+      "original": "https://t.co/C7vkg0rahP",
+      "replacement": "https://x.com/b4s7s3/status/2123007661235200312/photo/6"
+     },
+     {
+      "type": "media",
+      "indices": [
+       23,
+       46
+      ],
+      "id": "2123007639621918720",
+      "display": "pic.x.com/C7vkg0rahP",
+      "original": "https://t.co/C7vkg0rahP",
+      "replacement": "https://x.com/b4s7s3/status/2123007661235200312/photo/7"
+     },
+     {
+      "type": "media",
+      "indices": [
+       23,
+       46
+      ],
+      "id": "2123007639634501632",
+      "display": "pic.x.com/C7vkg0rahP",
+      "original": "https://t.co/C7vkg0rahP",
+      "replacement": "https://x.com/b4s7s3/status/2123007661235200312/photo/8"
+     },
+     {
+      "type": "media",
+      "indices": [
+       23,
+       46
+      ],
+      "id": "2123007639609389056",
+      "display": "pic.x.com/C7vkg0rahP",
+      "original": "https://t.co/C7vkg0rahP",
+      "replacement": "https://x.com/b4s7s3/status/2123007661235200312/photo/9"
+     },
+     {
+      "type": "media",
+      "indices": [
+       23,
+       46
+      ],
+      "id": "2123007639668117504",
+      "display": "pic.x.com/C7vkg0rahP",
+      "original": "https://t.co/C7vkg0rahP",
+      "replacement": "https://x.com/b4s7s3/status/2123007661235200312/photo/10"
+     }
+    ]
+   },
+   "author": {
+    "screen_name": "b4s7s3",
+    "url": "https://x.com/b4s7s3",
+    "id": "2090801756053876736",
+    "followers": 3016,
+    "following": 504,
+    "likes": 3101,
+    "media_count": 136,
+    "statuses": 4655,
+    "name": "ペレ",
+    "description": "最後の1行で、物語がひっくり返る|夫婦の秘密、家族の嘘、職場の裏切り。|人間関係のドロドロや大どんでん返しが好きな人へ。|1分で読める衝撃の創作ストーリーを毎日投稿|まずは固定ポストから。",
+    "raw_description": {
+     "text": "最後の1行で、物語がひっくり返る|夫婦の秘密、家族の嘘、職場の裏切り。|人間関係のドロドロや大どんでん返しが好きな人へ。|1分で読める衝撃の創作ストーリーを毎日投稿|まずは固定ポストから。",
+     "facets": []
+    },
+    "location": "",
+    "banner_url": "https://pbs.twimg.com/profile_banners/2090801756053876736/1789953703",
+    "avatar_url": "https://pbs.twimg.com/profile_images/2104201936048467968/xD8RH0ol_200x200.jpg",
+    "joined": "Fri Aug 21 14:02:38 +0000 2026",
+    "protected": false,
+    "website": null,
+    "verification": {
+     "verified": true,
+     "verified_at": null,
+     "type": "individual"
+    },
+    "type": "profile"
+   },
+   "replies": 2,
+   "reposts": 1,
+   "likes": 14,
+   "bookmarks": 1,
+   "quotes": 1,
+   "embed_card": "summary_large_image",
+   "created_at": "Wed Nov 18 10:57:24 +0000 2026",
+   "created_timestamp": 1794999444,
+   "possibly_sensitive": false,
+   "views": 282698,
+   "is_note_tweet": false,
+   "community_note": null,
+   "lang": "ja",
+   "replying_to": null,
+   "media": {
+    "all": [
+     {
+      "type": "photo",
+      "id": "2123007639798099968",
+      "url": "https://pbs.twimg.com/media/HXZwM0GbMAA2g7V.jpg?name=orig",
+      "width": 1254,
+      "height": 1254
+     },
+     {
+      "type": "photo",
+      "id": "2123007639651291136",
+      "url": "https://pbs.twimg.com/media/HXZwMzjbEAAFIvN.jpg?name=orig",
+      "width": 1254,
+      "height": 1254
+     },
+     {
+      "type": "photo",
+      "id": "2123007639617683456",
+      "url": "https://pbs.twimg.com/media/HXZwMzbaQAAJNSY.jpg?name=orig",
+      "width": 1254,
+      "height": 1254
+     },
+     {
+      "type": "photo",
+      "id": "2123007639609372672",
+      "url": "https://pbs.twimg.com/media/HXZwMzZbcAAvLqO.jpg?name=orig",
+      "width": 1254,
+      "height": 1254
+     },
+     {
+      "type": "photo",
+      "id": "2123007639642882048",
+      "url": "https://pbs.twimg.com/media/HXZwMzhawAApm26.jpg?name=orig",
+      "width": 1254,
+      "height": 1254
+     },
+     {
+      "type": "photo",
+      "id": "2123007639663837184",
+      "url": "https://pbs.twimg.com/media/HXZwMzmagAAzh8a.jpg?name=orig",
+      "width": 1254,
+      "height": 1254
+     },
+     {
+      "type": "photo",
+      "id": "2123007639621918720",
+      "url": "https://pbs.twimg.com/media/HXZwMzca4AAufTk.jpg?name=orig",
+      "width": 1254,
+      "height": 1254
+     },
+     {
+      "type": "photo",
+      "id": "2123007639634501632",
+      "url": "https://pbs.twimg.com/media/HXZwMzfa4AASt8a.jpg?name=orig",
+      "width": 1254,
+      "height": 1254
+     },
+     {
+      "type": "photo",
+      "id": "2123007639609389056",
+      "url": "https://pbs.twimg.com/media/HXZwMzZbsAAQmSB.jpg?name=orig",
+      "width": 1254,
+      "height": 1254
+     },
+     {
+      "type": "photo",
+      "id": "2123007639668117504",
+      "url": "https://pbs.twimg.com/media/HXZwMznb0AAAaoZ.jpg?name=orig",
+      "width": 1254,
+      "height": 1254
+     }
+    ],
+    "photos": [
+     {
+      "type": "photo",
+      "id": "2123007639798099968",
+      "url": "https://pbs.twimg.com/media/HXZwM0GbMAA2g7V.jpg?name=orig",
+      "width": 1254,
+      "height": 1254
+     },
+     {
+      "type": "photo",
+      "id": "2123007639651291136",
+      "url": "https://pbs.twimg.com/media/HXZwMzjbEAAFIvN.jpg?name=orig",
+      "width": 1254,
+      "height": 1254
+     },
+     {
+      "type": "photo",
+      "id": "2123007639617683456",
+      "url": "https://pbs.twimg.com/media/HXZwMzbaQAAJNSY.jpg?name=orig",
+      "width": 1254,
+      "height": 1254
+     },
+     {
+      "type": "photo",
+      "id": "2123007639609372672",
+      "url": "https://pbs.twimg.com/media/HXZwMzZbcAAvLqO.jpg?name=orig",
+      "width": 1254,
+      "height": 1254
+     },
+     {
+      "type": "photo",
+      "id": "2123007639642882048",
+      "url": "https://pbs.twimg.com/media/HXZwMzhawAApm26.jpg?name=orig",
+      "width": 1254,
+      "height": 1254
+     },
+     {
+      "type": "photo",
+      "id": "2123007639663837184",
+      "url": "https://pbs.twimg.com/media/HXZwMzmagAAzh8a.jpg?name=orig",
+      "width": 1254,
+      "height": 1254
+     },
+     {
+      "type": "photo",
+      "id": "2123007639621918720",
+      "url": "https://pbs.twimg.com/media/HXZwMzca4AAufTk.jpg?name=orig",
+      "width": 1254,
+      "height": 1254
+     },
+     {
+      "type": "photo",
+      "id": "2123007639634501632",
+      "url": "https://pbs.twimg.com/media/HXZwMzfa4AASt8a.jpg?name=orig",
+      "width": 1254,
+      "height": 1254
+     },
+     {
+      "type": "photo",
+      "id": "2123007639609389056",
+      "url": "https://pbs.twimg.com/media/HXZwMzZbsAAQmSB.jpg?name=orig",
+      "width": 1254,
+      "height": 1254
+     },
+     {
+      "type": "photo",
+      "id": "2123007639668117504",
+      "url": "https://pbs.twimg.com/media/HXZwMznb0AAAaoZ.jpg?name=orig",
+      "width": 1254,
+      "height": 1254
+     }
+    ],
+    "mosaic": {
+     "type": "mosaic_photo",
+     "formats": {
+      "jpeg": "https://mosaic.fxtwitter.com/jpeg/2123007661235200312/HXZwM0GbMAA2g7V/HXZwMzjbEAAFIvN/HXZwMzbaQAAJNSY/HXZwMzZbcAAvLqO",
+      "webp": "https://mosaic.fxtwitter.com/webp/2123007661235200312/HXZwM0GbMAA2g7V/HXZwMzjbEAAFIvN/HXZwMzbaQAAJNSY/HXZwMzZbcAAvLqO"
+     }
+    }
+   },
+   "provider": "twitter",
+   "reposted_by": null
+  },
+  {
+   "type": "status",
+   "url": "https://x.com/b4s7s3/status/2123038135940722896",
+   "id": "2123038135940722896",
+   "text": "https://x.com/b4s7s3/status/2123038025794105814",
+   "raw_text": {
+    "text": "https://t.co/zK2HrYacJL",
+    "display_text_range": [
+     0,
+     23
+    ],
+    "facets": [
+     {
+      "type": "url",
+      "indices": [
+       0,
+       23
+      ],
+      "original": "https://t.co/zK2HrYacJL",
+      "replacement": "https://x.com/b4s7s3/status/2123038025794105814",
+      "display": "x.com/b4s7s3/status/…"
+     }
+    ]
+   },
+   "author": {
+    "screen_name": "b4s7s3",
+    "url": "https://x.com/b4s7s3",
+    "id": "2090801756053876736",
+    "followers": 3016,
+    "following": 504,
+    "likes": 3101,
+    "media_count": 136,
+    "statuses": 4655,
+    "name": "ペレ",
+    "description": "最後の1行で、物語がひっくり返る|夫婦の秘密、家族の嘘、職場の裏切り。|人間関係のドロドロや大どんでん返しが好きな人へ。|1分で読める衝撃の創作ストーリーを毎日投稿|まずは固定ポストから。",
+    "raw_description": {
+     "text": "最後の1行で、物語がひっくり返る|夫婦の秘密、家族の嘘、職場の裏切り。|人間関係のドロドロや大どんでん返しが好きな人へ。|1分で読める衝撃の創作ストーリーを毎日投稿|まずは固定ポストから。",
+     "facets": []
+    },
+    "location": "",
+    "banner_url": "https://pbs.twimg.com/profile_banners/2090801756053876736/1789953703",
+    "avatar_url": "https://pbs.twimg.com/profile_images/2104201936048467968/xD8RH0ol_200x200.jpg",
+    "joined": "Fri Aug 21 14:02:38 +0000 2026",
+    "protected": false,
+    "website": null,
+    "verification": {
+     "verified": true,
+     "verified_at": null,
+     "type": "individual"
+    },
+    "type": "profile"
+   },
+   "replies": 1,
+   "reposts": 0,
+   "likes": 1,
+   "bookmarks": 0,
+   "quotes": 0,
+   "embed_card": "summary_large_image",
+   "created_at": "Wed Nov 18 12:58:30 +0000 2026",
+   "created_timestamp": 1795006710,
+   "possibly_sensitive": false,
+   "views": 1143,
+   "is_note_tweet": false,
+   "community_note": null,
+   "lang": null,
+   "replying_to": {
+    "screen_name": "b4s7s3",
+    "status": "2123007661235200312",
+    "url": "https://x.com/b4s7s3/status/2123007661235200312",
+    "profile_url": "https://x.com/b4s7s3"
+   },
+   "media": {},
+   "quote": {
+    "type": "status",
+    "url": "https://x.com/b4s7s3/status/2123038025794105814",
+    "id": "2123038025794105814",
+    "text": "コストコで分かる育ちの悪さ、、",
+    "raw_text": {
+     "text": "コストコで分かる育ちの悪さ、、 https://t.co/Q6m6Y4q84J",
+     "display_text_range": [
+      0,
+      15
+     ],
+     "facets": [
+      {
+       "type": "media",
+       "indices": [
+        16,
+        39
+       ],
+       "id": "2123038008488448000",
+       "display": "pic.x.com/Q6m6Y4q84J",
+       "original": "https://t.co/Q6m6Y4q84J",
+       "replacement": "https://x.com/b4s7s3/status/2123038025794105814/photo/1"
+      },
+      {
+       "type": "media",
+       "indices": [
+        16,
+        39
+       ],
+       "id": "2123038008505221120",
+       "display": "pic.x.com/Q6m6Y4q84J",
+       "original": "https://t.co/Q6m6Y4q84J",
+       "replacement": "https://x.com/b4s7s3/status/2123038025794105814/photo/2"
+      },
+      {
+       "type": "media",
+       "indices": [
+        16,
+        39
+       ],
+       "id": "2123038008542896129",
+       "display": "pic.x.com/Q6m6Y4q84J",
+       "original": "https://t.co/Q6m6Y4q84J",
+       "replacement": "https://x.com/b4s7s3/status/2123038025794105814/photo/3"
+      },
+      {
+       "type": "media",
+       "indices": [
+        16,
+        39
+       ],
+       "id": "2123038008454905856",
+       "display": "pic.x.com/Q6m6Y4q84J",
+       "original": "https://t.co/Q6m6Y4q84J",
+       "replacement": "https://x.com/b4s7s3/status/2123038025794105814/photo/4"
+      },
+      {
+       "type": "media",
+       "indices": [
+        16,
+        39
+       ],
+       "id": "2123038008517840896",
+       "display": "pic.x.com/Q6m6Y4q84J",
+       "original": "https://t.co/Q6m6Y4q84J",
+       "replacement": "https://x.com/b4s7s3/status/2123038025794105814/photo/5"
+      },
+      {
+       "type": "media",
+       "indices": [
+        16,
+        39
+       ],
+       "id": "2123038008500969472",
+       "display": "pic.x.com/Q6m6Y4q84J",
+       "original": "https://t.co/Q6m6Y4q84J",
+       "replacement": "https://x.com/b4s7s3/status/2123038025794105814/photo/6"
+      },
+      {
+       "type": "media",
+       "indices": [
+        16,
+        39
+       ],
+       "id": "2123038008496766976",
+       "display": "pic.x.com/Q6m6Y4q84J",
+       "original": "https://t.co/Q6m6Y4q84J",
+       "replacement": "https://x.com/b4s7s3/status/2123038025794105814/photo/7"
+      },
+      {
+       "type": "media",
+       "indices": [
+        16,
+        39
+       ],
+       "id": "2123038008509399041",
+       "display": "pic.x.com/Q6m6Y4q84J",
+       "original": "https://t.co/Q6m6Y4q84J",
+       "replacement": "https://x.com/b4s7s3/status/2123038025794105814/photo/8"
+      },
+      {
+       "type": "media",
+       "indices": [
+        16,
+        39
+       ],
+       "id": "2123038008526123008",
+       "display": "pic.x.com/Q6m6Y4q84J",
+       "original": "https://t.co/Q6m6Y4q84J",
+       "replacement": "https://x.com/b4s7s3/status/2123038025794105814/photo/9"
+      },
+      {
+       "type": "media",
+       "indices": [
+        16,
+        39
+       ],
+       "id": "2123038008542920704",
+       "display": "pic.x.com/Q6m6Y4q84J",
+       "original": "https://t.co/Q6m6Y4q84J",
+       "replacement": "https://x.com/b4s7s3/status/2123038025794105814/photo/10"
+      }
+     ]
+    },
+    "author": {
+     "screen_name": "b4s7s3",
+     "url": "https://x.com/b4s7s3",
+     "id": "2090801756053876736",
+     "followers": 3016,
+     "following": 504,
+     "likes": 3101,
+     "media_count": 136,
+     "statuses": 4655,
+     "name": "ペレ",
+     "description": "最後の1行で、物語がひっくり返る|夫婦の秘密、家族の嘘、職場の裏切り。|人間関係のドロドロや大どんでん返しが好きな人へ。|1分で読める衝撃の創作ストーリーを毎日投稿|まずは固定ポストから。",
+     "raw_description": {
+      "text": "最後の1行で、物語がひっくり返る|夫婦の秘密、家族の嘘、職場の裏切り。|人間関係のドロドロや大どんでん返しが好きな人へ。|1分で読める衝撃の創作ストーリーを毎日投稿|まずは固定ポストから。",
+      "facets": []
+     },
+     "location": "",
+     "banner_url": "https://pbs.twimg.com/profile_banners/2090801756053876736/1789953703",
+     "avatar_url": "https://pbs.twimg.com/profile_images/2104201936048467968/xD8RH0ol_200x200.jpg",
+     "joined": "Fri Aug 21 14:02:38 +0000 2026",
+     "protected": false,
+     "website": null,
+     "verification": {
+      "verified": true,
+      "verified_at": null,
+      "type": "individual"
+     },
+     "type": "profile"
+    },
+    "replies": 0,
+    "reposts": 3,
+    "likes": 8,
+    "bookmarks": 0,
+    "quotes": 1,
+    "embed_card": "summary_large_image",
+    "created_at": "Wed Nov 18 12:58:04 +0000 2026",
+    "created_timestamp": 1795006684,
+    "possibly_sensitive": false,
+    "views": 4322,
+    "is_note_tweet": false,
+    "community_note": null,
+    "lang": "ja",
+    "replying_to": null,
+    "media": {
+     "all": [
+      {
+       "type": "photo",
+       "id": "2123038008488448000",
+       "url": "https://pbs.twimg.com/media/HXaL0gSbUAAwxRD.jpg?name=orig",
+       "width": 1254,
+       "height": 1254
+      },
+      {
+       "type": "photo",
+       "id": "2123038008505221120",
+       "url": "https://pbs.twimg.com/media/HXaL0gWbQAAN8s3.jpg?name=orig",
+       "width": 1254,
+       "height": 1254
+      },
+      {
+       "type": "photo",
+       "id": "2123038008542896129",
+       "url": "https://pbs.twimg.com/media/HXaL0gfaIAE-iv-.jpg?name=orig",
+       "width": 1254,
+       "height": 1254
+      },
+      {
+       "type": "photo",
+       "id": "2123038008454905856",
+       "url": "https://pbs.twimg.com/media/HXaL0gKbgAAOTpJ.jpg?name=orig",
+       "width": 1254,
+       "height": 1254
+      },
+      {
+       "type": "photo",
+       "id": "2123038008517840896",
+       "url": "https://pbs.twimg.com/media/HXaL0gZb0AAhohy.jpg?name=orig",
+       "width": 1254,
+       "height": 1254
+      },
+      {
+       "type": "photo",
+       "id": "2123038008500969472",
+       "url": "https://pbs.twimg.com/media/HXaL0gVaYAAARw7.jpg?name=orig",
+       "width": 1254,
+       "height": 1254
+      },
+      {
+       "type": "photo",
+       "id": "2123038008496766976",
+       "url": "https://pbs.twimg.com/media/HXaL0gUaQAA2lvU.jpg?name=orig",
+       "width": 1254,
+       "height": 1254
+      },
+      {
+       "type": "photo",
+       "id": "2123038008509399041",
+       "url": "https://pbs.twimg.com/media/HXaL0gXbAAEFyeB.jpg?name=orig",
+       "width": 1254,
+       "height": 1254
+      },
+      {
+       "type": "photo",
+       "id": "2123038008526123008",
+       "url": "https://pbs.twimg.com/media/HXaL0gbaMAAuD6X.jpg?name=orig",
+       "width": 1254,
+       "height": 1254
+      },
+      {
+       "type": "photo",
+       "id": "2123038008542920704",
+       "url": "https://pbs.twimg.com/media/HXaL0gfagAAHD1J.jpg?name=orig",
+       "width": 1254,
+       "height": 1254
+      }
+     ],
+     "photos": [
+      {
+       "type": "photo",
+       "id": "2123038008488448000",
+       "url": "https://pbs.twimg.com/media/HXaL0gSbUAAwxRD.jpg?name=orig",
+       "width": 1254,
+       "height": 1254
+      },
+      {
+       "type": "photo",
+       "id": "2123038008505221120",
+       "url": "https://pbs.twimg.com/media/HXaL0gWbQAAN8s3.jpg?name=orig",
+       "width": 1254,
+       "height": 1254
+      },
+      {
+       "type": "photo",
+       "id": "2123038008542896129",
+       "url": "https://pbs.twimg.com/media/HXaL0gfaIAE-iv-.jpg?name=orig",
+       "width": 1254,
+       "height": 1254
+      },
+      {
+       "type": "photo",
+       "id": "2123038008454905856",
+       "url": "https://pbs.twimg.com/media/HXaL0gKbgAAOTpJ.jpg?name=orig",
+       "width": 1254,
+       "height": 1254
+      },
+      {
+       "type": "photo",
+       "id": "2123038008517840896",
+       "url": "https://pbs.twimg.com/media/HXaL0gZb0AAhohy.jpg?name=orig",
+       "width": 1254,
+       "height": 1254
+      },
+      {
+       "type": "photo",
+       "id": "2123038008500969472",
+       "url": "https://pbs.twimg.com/media/HXaL0gVaYAAARw7.jpg?name=orig",
+       "width": 1254,
+       "height": 1254
+      },
+      {
+       "type": "photo",
+       "id": "2123038008496766976",
+       "url": "https://pbs.twimg.com/media/HXaL0gUaQAA2lvU.jpg?name=orig",
+       "width": 1254,
+       "height": 1254
+      },
+      {
+       "type": "photo",
+       "id": "2123038008509399041",
+       "url": "https://pbs.twimg.com/media/HXaL0gXbAAEFyeB.jpg?name=orig",
+       "width": 1254,
+       "height": 1254
+      },
+      {
+       "type": "photo",
+       "id": "2123038008526123008",
+       "url": "https://pbs.twimg.com/media/HXaL0gbaMAAuD6X.jpg?name=orig",
+       "width": 1254,
+       "height": 1254
+      },
+      {
+       "type": "photo",
+       "id": "2123038008542920704",
+       "url": "https://pbs.twimg.com/media/HXaL0gfagAAHD1J.jpg?name=orig",
+       "width": 1254,
+       "height": 1254
+      }
+     ]
+    },
+    "provider": "twitter",
+    "reposted_by": null
+   },
+   "provider": "twitter",
+   "reposted_by": null
+  }
+ ],
+ "author": {
+  "screen_name": "b4s7s3",
+  "url": "https://x.com/b4s7s3",
+  "id": "2090801756053876736",
+  "followers": 3016,
+  "following": 504,
+  "likes": 3101,
+  "media_count": 136,
+  "statuses": 4655,
+  "name": "ペレ",
+  "description": "最後の1行で、物語がひっくり返る|夫婦の秘密、家族の嘘、職場の裏切り。|人間関係のドロドロや大どんでん返しが好きな人へ。|1分で読める衝撃の創作ストーリーを毎日投稿|まずは固定ポストから。",
+  "raw_description": {
+   "text": "最後の1行で、物語がひっくり返る|夫婦の秘密、家族の嘘、職場の裏切り。|人間関係のドロドロや大どんでん返しが好きな人へ。|1分で読める衝撃の創作ストーリーを毎日投稿|まずは固定ポストから。",
+   "facets": []
+  },
+  "location": "",
+  "banner_url": "https://pbs.twimg.com/profile_banners/2090801756053876736/1789953703",
+  "avatar_url": "https://pbs.twimg.com/profile_images/2104201936048467968/xD8RH0ol_200x200.jpg",
+  "joined": "Fri Aug 21 14:02:38 +0000 2026",
+  "protected": false,
+  "website": null,
+  "verification": {
+   "verified": true,
+   "verified_at": null,
+   "type": "individual"
+  },
+  "type": "profile"
+ },
+ "code": 200
+}

@@ -1,0 +1,45 @@
+{
+  "account": {
+    "handle": "b4s7s3",
+    "id": "2090801756053876736",
+    "display_name": "ペレ",
+    "profile_url": "https://x.com/b4s7s3",
+    "reported_status_count_at_capture": 4655,
+    "followers": 3018,
+    "following": 505,
+    "joined": "Fri Aug 21 14:02:38 +0000 2026"
+  },
+  "source": {
+    "provider": "FxTwitter public API",
+    "endpoint": "https://api.fxtwitter.com/2/profile/id:2090801756053876736/statuses",
+    "parameters": {
+      "count": 100,
+      "with_replies": "1",
+      "profile_ref": "id:2090801756053876736"
+    },
+    "row_semantics": "with_replies=1 embeds the replied-to parent post as an extra row, so each reply consumes two rows; with_replies=0 returns posts plus reposts and no parents.",
+    "client_authentication": "none; no cookies, tokens, or API keys are sent",
+    "raw_pages": "source/pages/page-*.json",
+    "progress": "source/progress.json"
+  },
+  "collection": {
+    "started_at_utc": "2026-12-09T03:55:55.879449+00:00",
+    "finished_at_utc": "2026-12-09T04:02:25.205268+00:00",
+    "page_count": 164,
+    "timeline_rows": 3680,
+    "unique_timeline_statuses": 2284,
+    "duplicate_rows": 1396,
+    "authored_statuses": 937,
+    "reply_count": 761,
+    "original_count": 176,
+    "reposts_excluded": 1315,
+    "oldest_timestamp": 1792411841,
+    "newest_timestamp": 1796783306,
+    "reported_vs_observed_ratio": 0.2013,
+    "api_cursor_exhausted": false,
+    "termination_reason": "empty_page_with_continuation_cursor",
+    "window_since": null,
+    "before_window_dropped": 0
+  },
+  "coverage_note": "termination_reason='empty_page_with_continuation_cursor'; api_cursor_exhausted=False. Third-party upstream, not the owner's official export. Deleted, withheld, protected, or upstream-omitted posts may be absent; do not describe this as a guaranteed complete archive."
+}
